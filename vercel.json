@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/admin2027",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/admin2027/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/((?!assets/|api/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
